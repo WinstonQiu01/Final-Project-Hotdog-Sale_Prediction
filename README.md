@@ -67,3 +67,5 @@ The recommendation is decision support only. The vendor should review the final 
 
 ```bash
 pip install -r requirements.txt
+
+2. Input 'streamlit run app.py' to run the app
