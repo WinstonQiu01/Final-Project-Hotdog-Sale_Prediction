@@ -1,0 +1,9 @@
+streamlit
+folium
+streamlit-folium
+geopy
+requests
+holidays
+scikit-learn
+pandas
+numpy
